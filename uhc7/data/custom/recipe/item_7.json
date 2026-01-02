@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "b": "minecraft:iron_ingot",
+    "c": "minecraft:copper_ingot",
+    "d": "minecraft:emerald",
+    "f": "minecraft:diamond",
+    "g": "minecraft:quartz",
+    "h": "minecraft:lapis_lazuli",
+    "i": "minecraft:redstone",
+    "j": "minecraft:coal"
+  },
+  "pattern": [
+    "abc",
+    "dfg",
+    "hij"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": "{punto_item:1, id_item:7}",
+      "minecraft:item_name": "Vale de Punto",
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "show_notification": true
+}
